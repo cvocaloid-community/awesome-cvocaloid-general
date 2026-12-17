@@ -1,4 +1,107 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 104337773,
+      "full_name": "1c7/chinese-independent-developer",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1500450832,
+      "full_name": "a17789723119-creator/BRrenovate",
+      "reason": "empty repository",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 741679293,
+      "full_name": "andrew/ultimate-awesome",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1500483830,
+      "full_name": "freetryMyleft/ashare-ai-quant",
+      "reason": "empty repository",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 572341295,
+      "full_name": "jxzzlfh/awesome-stars",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1284605852,
+      "full_name": "kael-odin/awesome-academic-research-skills",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 198552685,
+      "full_name": "Mr-xn/Penetration_Testing_POC",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1477518962,
+      "full_name": "muyang520/awesome-mobile-re-mcp-skills",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1069562334,
+      "full_name": "tyang816/Awesome-TCM-LLM",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 64724851,
+      "full_name": "wangjiezhe/awesome-stars",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1472765511,
+      "full_name": "wangjirong670/ortho-rehab-harness",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 723933053,
+      "full_name": "xianshang33/llm-paper-daily",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 789432561,
+      "full_name": "YSGStudyHards/Awesome-Tools",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1375473949,
+      "full_name": "yzfly/awesome-jev-zh",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 208555789,
+      "full_name": "zenny-chen/GPU-architectures-docs-and-demos",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 845309159,
+      "full_name": "zhaojunliing/awesome-stars",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 179329668,
+      "full_name": "ZhihaoXie/awesome-bioinformatics-tools",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    }
+  ]
 }

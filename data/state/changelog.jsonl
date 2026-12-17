@@ -19,3 +19,21 @@
 {"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"accord-net/framework","id":3964514,"reason":"archived","actor":"automation"}
 {"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"EOSIO/eosjs","id":99262393,"reason":"archived","actor":"automation"}
 {"at":"2026-12-17T06:37:32Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":20,"updated":0,"water":"2026-12-17"}
+{"at":"2026-12-17T10:38:26Z","action":"exclude","repo":"Mr-xn/Penetration_Testing_POC","id":198552685,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:26Z","action":"exclude","repo":"kael-odin/awesome-academic-research-skills","id":1284605852,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:27Z","action":"exclude","repo":"1c7/chinese-independent-developer","id":104337773,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:28Z","action":"exclude","repo":"tyang816/Awesome-TCM-LLM","id":1069562334,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:29Z","action":"exclude","repo":"YSGStudyHards/Awesome-Tools","id":789432561,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:30Z","action":"exclude","repo":"xianshang33/llm-paper-daily","id":723933053,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:35Z","action":"exclude","repo":"yzfly/awesome-jev-zh","id":1375473949,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:36Z","action":"exclude","repo":"ZhihaoXie/awesome-bioinformatics-tools","id":179329668,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:38Z","action":"exclude","repo":"jxzzlfh/awesome-stars","id":572341295,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:39Z","action":"exclude","repo":"muyang520/awesome-mobile-re-mcp-skills","id":1477518962,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:40Z","action":"exclude","repo":"andrew/ultimate-awesome","id":741679293,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:41Z","action":"exclude","repo":"wangjiezhe/awesome-stars","id":64724851,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:42Z","action":"exclude","repo":"zenny-chen/GPU-architectures-docs-and-demos","id":208555789,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:45Z","action":"exclude","repo":"zhaojunliing/awesome-stars","id":845309159,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T10:38:46Z","action":"exclude","repo":"a17789723119-creator/BRrenovate","id":1500450832,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T10:38:46Z","action":"exclude","repo":"freetryMyleft/ashare-ai-quant","id":1500483830,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T10:38:46Z","action":"exclude","repo":"wangjirong670/ortho-rehab-harness","id":1472765511,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T10:38:46Z","action":"catalog-scan","scanned":300,"queued":0,"excluded":17,"updated":0,"water":"2026-12-17"}
