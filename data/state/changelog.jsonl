@@ -41,3 +41,5 @@
 {"at":"2026-12-17T17:25:31Z","action":"exclude","repo":"zhuyansen/awesome-claude-video-skills","id":1390088311,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T17:25:36Z","action":"exclude","repo":"losebird/dsh-plugin-market","id":1335183530,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T17:25:38Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":2,"updated":0,"water":"2026-12-17"}
+{"at":"2026-12-17T19:45:38Z","action":"radar-scan","scanned":39,"queued":1,"excluded":0,"skipped":38,"watermark":"2026-12-17"}
+{"at":"2026-12-17T19:45:41Z","action":"issue-open","repo":"cvocaloid-community/awesome-luotianyi","number":2}
