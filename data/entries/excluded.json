@@ -38,6 +38,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1335183530,
+      "full_name": "losebird/dsh-plugin-market",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 198552685,
       "full_name": "Mr-xn/Penetration_Testing_POC",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -100,6 +106,12 @@
     {
       "id": 179329668,
       "full_name": "ZhihaoXie/awesome-bioinformatics-tools",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1390088311,
+      "full_name": "zhuyansen/awesome-claude-video-skills",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
     }
