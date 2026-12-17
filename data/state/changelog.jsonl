@@ -1,0 +1,21 @@
+{"at":"2026-12-17T06:37:21Z","action":"exclude","repo":"makoto56/penetration-suite-toolkit","id":402602579,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:37:22Z","action":"exclude","repo":"onewinner/VulToolsKit","id":820840321,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:37:24Z","action":"exclude","repo":"guchangan1/All-Defense-Tool","id":485348105,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:37:24Z","action":"exclude","repo":"Mr-xn/Penetration_Testing_POC","id":198552685,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:37:25Z","action":"exclude","repo":"AiHubCN/Awesome-Chinese-LLM","id":643916827,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:37:26Z","action":"exclude","repo":"jiangmuran/noterx","id":1204131622,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T06:37:28Z","action":"exclude","repo":"Wechat-ggGitHub/Awesome-GitHub-Repo","id":442071289,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:37:28Z","action":"exclude","repo":"chenryn/aiops-handbook","id":143674620,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:37:30Z","action":"exclude","repo":"kael-odin/awesome-academic-research-skills","id":1284605852,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"openFPGA666/FpgaGuide","id":606435422,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"userElaina/Open-JLU","id":406648618,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"tcp-nanqinlang/general","id":97065258,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"electronicarts/CnC_Generals_Zero_Hour","id":845818236,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"kubernetes-retired/dashboard","id":44350607,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"w3f/General-Grants-Program","id":140312212,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"typelevel/general","id":48224223,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"google/seq2seq","id":83732806,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"vechain/grant-program","id":362394837,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"accord-net/framework","id":3964514,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"exclude","repo":"EOSIO/eosjs","id":99262393,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T06:37:32Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":20,"updated":0,"water":"2026-12-17"}
