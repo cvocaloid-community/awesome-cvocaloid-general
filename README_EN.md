@@ -15,7 +15,7 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**34 repositories · 9 categories · built 2026-12-17 · newest repository activity 2026-12-15**
+**34 repositories · 9 categories · built 2026-12-18 · newest repository activity 2026-12-15**
 
 | Category | Repos |
 | --- | --- |
@@ -103,7 +103,7 @@ _None._
 
 ## Excluded
 
-→ 19 repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)
+→ 20 repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)
 
 ## By tag
 
