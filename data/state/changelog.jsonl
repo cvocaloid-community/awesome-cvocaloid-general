@@ -59,3 +59,5 @@
 {"at":"2026-12-19T01:19:05Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-12-19"}
 {"at":"2026-12-19T02:57:54Z","action":"exclude","repo":"chenyl8848/great-open-source-project","id":595514462,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-19T02:58:05Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":1,"updated":0,"water":"2026-12-19"}
+{"at":"2026-12-19T07:56:11Z","action":"exclude","repo":"huanglulu1108/alterlife","id":1502946163,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T07:56:11Z","action":"radar-scan","scanned":28,"queued":0,"excluded":1,"skipped":27,"watermark":"2026-12-19"}
