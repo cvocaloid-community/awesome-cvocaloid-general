@@ -103,7 +103,7 @@ _暂无。_
 
 ## 已排除列表
 
-→ 已排除 23 个仓库，名单见 [docs/EXCLUDED.md](docs/EXCLUDED.md)
+→ 已排除 27 个仓库，名单见 [docs/EXCLUDED.md](docs/EXCLUDED.md)
 
 ## 标签排行
 
