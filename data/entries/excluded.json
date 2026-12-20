@@ -14,6 +14,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1079216652,
+      "full_name": "abcpeak/apps-and-sites-collection",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-20"
+    },
+    {
       "id": 741679293,
       "full_name": "andrew/ultimate-awesome",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -186,6 +192,12 @@
       "full_name": "zhuyansen/awesome-claude-video-skills",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 727495103,
+      "full_name": "zituoguan/zituoguan",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-20"
     }
   ]
 }
