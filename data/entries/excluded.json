@@ -110,6 +110,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 622569125,
+      "full_name": "taishi-i/awesome-ChatGPT-repositories",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-21"
+    },
+    {
       "id": 58469357,
       "full_name": "thuquant/awesome-quant",
       "reason": "aggregator: README indexes many unrelated repositories",
