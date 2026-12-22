@@ -128,6 +128,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 406648618,
+      "full_name": "userElaina/Open-JLU",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-22"
+    },
+    {
       "id": 64724851,
       "full_name": "wangjiezhe/awesome-stars",
       "reason": "aggregator: README indexes many unrelated repositories",
