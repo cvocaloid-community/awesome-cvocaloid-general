@@ -110,3 +110,4 @@
 {"at":"2026-12-23T02:19:47Z","action":"exclude","repo":"viva4410/lolPersonalTeamStatistics","id":1507989423,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T02:19:47Z","action":"exclude","repo":"sltkcyf/TrendRadar3","id":1507960393,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T02:19:47Z","action":"catalog-scan","scanned":300,"queued":0,"excluded":7,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T02:22:23Z","action":"radar-scan","scanned":10,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-23"}
