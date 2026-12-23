@@ -80,10 +80,22 @@
       "at": "2026-12-20"
     },
     {
+      "id": 1508071788,
+      "full_name": "HongJie-777/csi300-factor-model",
+      "reason": "empty repository",
+      "at": "2026-12-23"
+    },
+    {
       "id": 1502946163,
       "full_name": "huanglulu1108/alterlife",
       "reason": "empty",
       "at": "2026-12-19"
+    },
+    {
+      "id": 386279426,
+      "full_name": "iOSSecurity/iOSSecurity",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
     },
     {
       "id": 572341295,
@@ -120,6 +132,12 @@
       "full_name": "muyang520/awesome-mobile-re-mcp-skills",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1508066492,
+      "full_name": "qinyi1006/int4-fp19",
+      "reason": "empty repository",
+      "at": "2026-12-23"
     },
     {
       "id": 1507960393,
@@ -180,6 +198,12 @@
       "full_name": "weimingtom/wmt_vn_study",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-20"
+    },
+    {
+      "id": 1508041117,
+      "full_name": "wentao3225/repo-lens",
+      "reason": "empty repository",
+      "at": "2026-12-23"
     },
     {
       "id": 723933053,
