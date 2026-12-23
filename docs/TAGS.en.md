@@ -10,9 +10,9 @@ Each tag has its own ranked document.
 | [Live2D](tags/live2d.en.md) | 1 |
 | [TTS & AI](tags/tts-ai.en.md) | 7 |
 | [Theme & Skin](tags/theme-skin.en.md) | 5 |
-| [Data & Tools](tags/data-tools.en.md) | 13 |
+| [Data & Tools](tags/data-tools.en.md) | 14 |
 | [Game & Mod](tags/game-mod.en.md) | 9 |
-| [Audio & Assets](tags/audio-assets.en.md) | 24 |
+| [Audio & Assets](tags/audio-assets.en.md) | 25 |
 | [Community](tags/community-site.en.md) | 13 |
 | [Docs](tags/docs.en.md) | 3 |
 | [Voicebank](tags/voicebank.en.md) | 11 |

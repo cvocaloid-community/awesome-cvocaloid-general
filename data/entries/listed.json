@@ -172,6 +172,27 @@
       ]
     },
     {
+      "id": 873635685,
+      "full_name": "icedata-top/hantang-daily",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "寒棠 Daily/Minute：采集 B 站中文 VOCALOID 视频数据的工具，用于统计月报、洛榜与殿堂计时",
+      "stars": 2,
+      "language": "Java",
+      "pushed_at": "2026-06-06T15:54:18Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-23",
+      "source": "manual",
+      "evidence": [
+        "README: 寒棠 Daily/Minute 采集 B 站中文 VOCALOID 视频数据（搜索关键词 洛天依 / 中文VOCALOID），用于统计月报、洛榜、年榜"
+      ],
+      "tags": [
+        "data-tools",
+        "audio-assets"
+      ]
+    },
+    {
       "id": 93931417,
       "full_name": "LovelyA72/8051qianchenrumeng",
       "aliases": [],
