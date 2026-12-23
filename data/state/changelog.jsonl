@@ -102,11 +102,11 @@
 {"at":"2026-12-22T21:58:55Z","action":"radar-scan","scanned":7,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-22"}
 {"at":"2026-12-22T22:37:17Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-22"}
 {"at":"2026-12-23T02:11:53Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}
-{"at":"2026-12-23T02:18:59Z","action":"exclude","repo":"zhanyce/mgu-apps-zh","id":1469819941,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
-{"at":"2026-12-23T02:19:01Z","action":"exclude","repo":"the911fund/skill-of-skills","id":1140248066,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
-{"at":"2026-12-23T02:19:10Z","action":"exclude","repo":"hczhou-cn/open-dqms","id":1507994238,"reason":"empty repository","actor":"automation"}
-{"at":"2026-12-23T02:19:10Z","action":"exclude","repo":"050415/modern-signal-processing-project","id":1507957836,"reason":"empty repository","actor":"automation"}
-{"at":"2026-12-23T02:19:10Z","action":"exclude","repo":"zhangruomei9521/ruomeinode","id":1507109086,"reason":"empty repository","actor":"automation"}
-{"at":"2026-12-23T02:19:10Z","action":"exclude","repo":"viva4410/lolPersonalTeamStatistics","id":1507989423,"reason":"empty repository","actor":"automation"}
-{"at":"2026-12-23T02:19:10Z","action":"exclude","repo":"sltkcyf/TrendRadar3","id":1507960393,"reason":"empty repository","actor":"automation"}
-{"at":"2026-12-23T02:19:10Z","action":"catalog-scan","scanned":300,"queued":0,"excluded":7,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T02:19:40Z","action":"exclude","repo":"zhanyce/mgu-apps-zh","id":1469819941,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-23T02:19:41Z","action":"exclude","repo":"the911fund/skill-of-skills","id":1140248066,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-23T02:19:47Z","action":"exclude","repo":"hczhou-cn/open-dqms","id":1507994238,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T02:19:47Z","action":"exclude","repo":"050415/modern-signal-processing-project","id":1507957836,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T02:19:47Z","action":"exclude","repo":"zhangruomei9521/ruomeinode","id":1507109086,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T02:19:47Z","action":"exclude","repo":"viva4410/lolPersonalTeamStatistics","id":1507989423,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T02:19:47Z","action":"exclude","repo":"sltkcyf/TrendRadar3","id":1507960393,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T02:19:47Z","action":"catalog-scan","scanned":300,"queued":0,"excluded":7,"updated":0,"water":"2026-12-23"}
