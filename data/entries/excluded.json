@@ -122,6 +122,12 @@
       "at": "2026-12-18"
     },
     {
+      "id": 254254020,
+      "full_name": "liangruibupt/aws-is-how",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
+    },
+    {
       "id": 1335183530,
       "full_name": "losebird/dsh-plugin-market",
       "reason": "aggregator: README indexes many unrelated repositories",

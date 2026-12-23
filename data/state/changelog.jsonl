@@ -121,3 +121,5 @@
 {"at":"2026-12-23T05:02:03Z","action":"exclude","repo":"luyuzhe1111/jlceda-design","id":1508100841,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T05:02:03Z","action":"catalog-scan","scanned":300,"queued":0,"excluded":2,"updated":0,"water":"2026-12-23"}
 {"at":"2026-12-23T10:02:00Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":16,"watermark":"2026-12-23"}
+{"at":"2026-12-23T12:50:47Z","action":"exclude","repo":"liangruibupt/aws-is-how","id":254254020,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-23T12:50:55Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":1,"updated":0,"water":"2026-12-23"}
