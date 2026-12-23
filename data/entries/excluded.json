@@ -56,6 +56,12 @@
       "at": "2026-12-19"
     },
     {
+      "id": 1508131940,
+      "full_name": "dmuxue/iptv-cn",
+      "reason": "empty repository",
+      "at": "2026-12-23"
+    },
+    {
       "id": 1500483830,
       "full_name": "freetryMyleft/ashare-ai-quant",
       "reason": "empty repository",
@@ -120,6 +126,12 @@
       "full_name": "losebird/dsh-plugin-market",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1508100841,
+      "full_name": "luyuzhe1111/jlceda-design",
+      "reason": "empty repository",
+      "at": "2026-12-23"
     },
     {
       "id": 198552685,

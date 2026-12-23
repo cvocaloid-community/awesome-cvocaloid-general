@@ -117,3 +117,6 @@
 {"at":"2026-12-23T03:55:53Z","action":"exclude","repo":"wentao3225/repo-lens","id":1508041117,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T03:55:54Z","action":"catalog-scan","scanned":300,"queued":0,"excluded":4,"updated":0,"water":"2026-12-23"}
 {"at":"2026-12-23T04:59:30Z","action":"add","repo":"icedata-top/hantang-daily","category":"data-tools","actor":"manual"}
+{"at":"2026-12-23T05:02:03Z","action":"exclude","repo":"dmuxue/iptv-cn","id":1508131940,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T05:02:03Z","action":"exclude","repo":"luyuzhe1111/jlceda-design","id":1508100841,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T05:02:03Z","action":"catalog-scan","scanned":300,"queued":0,"excluded":2,"updated":0,"water":"2026-12-23"}
