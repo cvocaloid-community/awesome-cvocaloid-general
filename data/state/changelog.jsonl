@@ -132,3 +132,7 @@
 {"at":"2026-12-24T10:39:15Z","action":"radar-scan","scanned":22,"queued":0,"excluded":0,"skipped":22,"watermark":"2026-12-24"}
 {"at":"2026-12-24T12:55:37Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-24"}
 {"at":"2026-12-24T17:45:50Z","action":"radar-scan","scanned":24,"queued":0,"excluded":0,"skipped":24,"watermark":"2026-12-24"}
+{"at":"2026-12-24T22:19:02Z","action":"exclude","repo":"ai919/Awesome-ChatGPT","id":653619843,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-24T22:19:09Z","action":"exclude","repo":"yaoqs/resource-navigator","id":195626687,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-24T22:19:13Z","action":"exclude","repo":"uhub/awesome-go","id":40585820,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-24T22:19:14Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":3,"updated":0,"water":"2026-12-24"}

@@ -26,6 +26,12 @@
       "at": "2026-12-20"
     },
     {
+      "id": 653619843,
+      "full_name": "ai919/Awesome-ChatGPT",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-24"
+    },
+    {
       "id": 741679293,
       "full_name": "andrew/ultimate-awesome",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -194,6 +200,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 40585820,
+      "full_name": "uhub/awesome-go",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-24"
+    },
+    {
       "id": 406648618,
       "full_name": "userElaina/Open-JLU",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -234,6 +246,12 @@
       "full_name": "xianshang33/llm-paper-daily",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 195626687,
+      "full_name": "yaoqs/resource-navigator",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-24"
     },
     {
       "id": 1503131756,
