@@ -129,3 +129,4 @@
 {"at":"2026-12-24T03:16:38Z","action":"radar-scan","scanned":26,"queued":0,"excluded":0,"skipped":23,"watermark":"2026-12-24"}
 {"at":"2026-12-24T03:58:44Z","action":"exclude","repo":"Nop3z/IOTsec-all-in-one","id":873707631,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-24T03:58:49Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":1,"updated":0,"water":"2026-12-24"}
+{"at":"2026-12-24T10:39:15Z","action":"radar-scan","scanned":22,"queued":0,"excluded":0,"skipped":22,"watermark":"2026-12-24"}
