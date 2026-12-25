@@ -143,3 +143,4 @@
 {"at":"2026-12-25T12:47:43Z","action":"exclude","repo":"yuxiaopeng/Github-Ranking-AI","id":642397256,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-25T12:47:54Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":1,"updated":0,"water":"2026-12-25"}
 {"at":"2026-12-25T17:46:58Z","action":"radar-scan","scanned":13,"queued":0,"excluded":0,"skipped":13,"watermark":"2026-12-25"}
+{"at":"2026-12-25T22:16:40Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-25"}
