@@ -32,10 +32,28 @@
       "at": "2026-12-24"
     },
     {
+      "id": 1515920874,
+      "full_name": "Allen3472/FPGA-DDS-Signal-Generator",
+      "reason": "empty repository",
+      "at": "2026-12-29"
+    },
+    {
+      "id": 1515936548,
+      "full_name": "Allen3472/FPGA-Verilog-Modules-Basys3",
+      "reason": "empty repository",
+      "at": "2026-12-29"
+    },
+    {
       "id": 741679293,
       "full_name": "andrew/ultimate-awesome",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1515922230,
+      "full_name": "ArcherStride/dvfjvf",
+      "reason": "empty repository",
+      "at": "2026-12-29"
     },
     {
       "id": 959251284,
@@ -68,6 +86,24 @@
       "at": "2026-12-23"
     },
     {
+      "id": 1515931841,
+      "full_name": "Dolin27/guandan-2026",
+      "reason": "empty repository",
+      "at": "2026-12-29"
+    },
+    {
+      "id": 1515916184,
+      "full_name": "dracocheng15/dracocheng-trendradar",
+      "reason": "empty repository",
+      "at": "2026-12-29"
+    },
+    {
+      "id": 1515923144,
+      "full_name": "fredliu168/openword",
+      "reason": "empty repository",
+      "at": "2026-12-29"
+    },
+    {
       "id": 1500483830,
       "full_name": "freetryMyleft/ashare-ai-quant",
       "reason": "empty repository",
@@ -96,6 +132,12 @@
       "full_name": "Herdeny/awesome-dsh-plugins-2026",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-20"
+    },
+    {
+      "id": 560725242,
+      "full_name": "hiifong/starList",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-29"
     },
     {
       "id": 1508071788,
@@ -138,6 +180,12 @@
       "full_name": "leeguandong/Awesome-Chinese-Stable-Diffusion",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-26"
+    },
+    {
+      "id": 1515899067,
+      "full_name": "lianglk863/solidworks-copilot",
+      "reason": "empty repository",
+      "at": "2026-12-29"
     },
     {
       "id": 254254020,
@@ -228,6 +276,12 @@
       "full_name": "uhub/awesome-java",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-26"
+    },
+    {
+      "id": 1515904606,
+      "full_name": "UnALDH/InferGate",
+      "reason": "empty repository",
+      "at": "2026-12-29"
     },
     {
       "id": 406648618,

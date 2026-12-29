@@ -170,3 +170,13 @@
 {"at":"2026-12-28T17:51:27Z","action":"radar-scan","scanned":27,"queued":0,"excluded":0,"skipped":26,"watermark":"2026-12-28"}
 {"at":"2026-12-29T01:21:22Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-29T01:50:35Z","action":"add","repo":"kun14s/Conts-VSinger","category":"data-tools","actor":"manual"}
+{"at":"2026-12-29T01:54:08Z","action":"exclude","repo":"Allen3472/FPGA-Verilog-Modules-Basys3","id":1515936548,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T01:54:10Z","action":"exclude","repo":"hiifong/starList","id":560725242,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-29T01:54:11Z","action":"exclude","repo":"Allen3472/FPGA-DDS-Signal-Generator","id":1515920874,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T01:54:18Z","action":"exclude","repo":"fredliu168/openword","id":1515923144,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T01:54:18Z","action":"exclude","repo":"ArcherStride/dvfjvf","id":1515922230,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T01:54:18Z","action":"exclude","repo":"Dolin27/guandan-2026","id":1515931841,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T01:54:18Z","action":"exclude","repo":"lianglk863/solidworks-copilot","id":1515899067,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T01:54:18Z","action":"exclude","repo":"dracocheng15/dracocheng-trendradar","id":1515916184,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T01:54:18Z","action":"exclude","repo":"UnALDH/InferGate","id":1515904606,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T01:54:18Z","action":"catalog-scan","scanned":284,"queued":0,"excluded":9,"updated":0,"water":"2026-12-29"}
