@@ -15,7 +15,7 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**35 个仓库 · 9 个分类 · 构建于 2026-12-29 · 最新仓库活动 2026-12-15**
+**36 个仓库 · 9 个分类 · 构建于 2026-12-29 · 最新仓库活动 2026-12-28**
 
 | 分类 | 仓库数 |
 | --- | --- |
@@ -23,13 +23,13 @@
 | Live2D | 1 |
 | 语音合成与对话 AI | 7 |
 | 主题·美化·壁纸 | 5 |
-| 数据·知识库·工具链 | 14 |
+| 数据·知识库·工具链 | 15 |
 | 游戏·模组·硬件 | 9 |
-| 音频·乐谱·素材 | 25 |
+| 音频·乐谱·素材 | 26 |
 | 社区站点与服务 | 13 |
 | 教程与文档 | 3 |
 
-**主要语言**：other (9) · Python (9) · JavaScript (5) · HTML (4) · TypeScript (3) · C# (2)
+**主要语言**：Python (10) · other (9) · JavaScript (5) · HTML (4) · TypeScript (3) · C# (2)
 <!-- END:STATS -->
 
 ## 关于中V综合
@@ -91,12 +91,13 @@ _程序自动取排行前 5 位，已排除精选与 Star 数为 0 的项目。_
 27. [Jeffreyz8102/vsinger-live-track](https://github.com/Jeffreyz8102/vsinger-live-track) `TypeScript · 标签: 数据·知识库·工具链, 音频·乐谱·素材` — VSinger 演出歌单追踪：Vsinger 六人 + 嘉宾演出者，events/setlists 数据
 28. [jmgay114514/LuoTianyi](https://github.com/jmgay114514/LuoTianyi) `HTML · 标签: 音频·乐谱·素材, 社区站点与服务` — Vsinger 六位角色介绍站，含洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯与墨清弦分页
 29. [koibi2/Vocaloid-singer-name-in-VSQX](https://github.com/koibi2/Vocaloid-singer-name-in-VSQX) `标签: 数据·知识库·工具链, 音频·乐谱·素材, 声库与调教` — Vocaloid歌手信息的对应表。vocaloid singer's name in vsqx(vocaloid3、4)。
-30. [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C# · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 音乐作品, 游戏` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
-31. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · 标签: 语音合成与对话 AI, 数据·知识库·工具链, 音频·乐谱·素材, 社区站点与服务, MCP / Agent 插件` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文
-32. [snowrabbit-top/vsinger](https://github.com/snowrabbit-top/vsinger) `HTML · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 社区站点与服务` — VSinger 资料站：洛天依、言和、乐正绫等歌手资料、作品与活动数据
-33. [sunny-luoyun/bilibili_vc](https://github.com/sunny-luoyun/bilibili_vc) `Python · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 社区站点与服务, 声库与调教` — B 站中文 VOCALOID 周刊统计数据整理
-34. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · 标签: 音频·乐谱·素材, 社区站点与服务, 声库与调教, 音乐作品` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
-35. [Vel044/vsinger-fanclub-card](https://github.com/Vel044/vsinger-fanclub-card) `Python · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 社区站点与服务` — Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯
+30. [kun14s/Conts-VSinger](https://github.com/kun14s/Conts-VSinger) `Python · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 音乐作品` — 开放、结构化、可机读的 VSinger 曲目资料库：按成员/曲目组织 JSON 与歌词
+31. [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C# · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 音乐作品, 游戏` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
+32. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · 标签: 语音合成与对话 AI, 数据·知识库·工具链, 音频·乐谱·素材, 社区站点与服务, MCP / Agent 插件` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文
+33. [snowrabbit-top/vsinger](https://github.com/snowrabbit-top/vsinger) `HTML · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 社区站点与服务` — VSinger 资料站：洛天依、言和、乐正绫等歌手资料、作品与活动数据
+34. [sunny-luoyun/bilibili_vc](https://github.com/sunny-luoyun/bilibili_vc) `Python · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 社区站点与服务, 声库与调教` — B 站中文 VOCALOID 周刊统计数据整理
+35. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · 标签: 音频·乐谱·素材, 社区站点与服务, 声库与调教, 音乐作品` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
+36. [Vel044/vsinger-fanclub-card](https://github.com/Vel044/vsinger-fanclub-card) `Python · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 社区站点与服务` — Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯
 
 ## 相关性较低列表
 
@@ -114,9 +115,9 @@ _暂无。_
 - [Live2D](docs/tags/live2d.md) (1)
 - [语音合成与对话 AI](docs/tags/tts-ai.md) (7)
 - [主题·美化·壁纸](docs/tags/theme-skin.md) (5)
-- [数据·知识库·工具链](docs/tags/data-tools.md) (14)
+- [数据·知识库·工具链](docs/tags/data-tools.md) (15)
 - [游戏·模组·硬件](docs/tags/game-mod.md) (9)
-- [音频·乐谱·素材](docs/tags/audio-assets.md) (25)
+- [音频·乐谱·素材](docs/tags/audio-assets.md) (26)
 - [社区站点与服务](docs/tags/community-site.md) (13)
 - [教程与文档](docs/tags/docs.md) (3)
 - [声库与调教](docs/tags/voicebank.md) (11)
@@ -125,7 +126,7 @@ _暂无。_
 - [表情包](docs/tags/sticker.md) (2)
 - [Web 前端](docs/tags/web.md) (2)
 - [AI Agent](docs/tags/agent.md) (1)
-- [音乐作品](docs/tags/music.md) (9)
+- [音乐作品](docs/tags/music.md) (10)
 - [游戏](docs/tags/game.md) (3)
 - [其他](docs/tags/other.md) (4)
 <!-- END:ENTRIES -->

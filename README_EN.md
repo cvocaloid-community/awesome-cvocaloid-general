@@ -15,7 +15,7 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**35 repositories · 9 categories · built 2026-12-29 · newest repository activity 2026-12-15**
+**36 repositories · 9 categories · built 2026-12-29 · newest repository activity 2026-12-28**
 
 | Category | Repos |
 | --- | --- |
@@ -23,13 +23,13 @@
 | Live2D | 1 |
 | TTS & AI | 7 |
 | Theme & Skin | 5 |
-| Data & Tools | 14 |
+| Data & Tools | 15 |
 | Game & Mod | 9 |
-| Audio & Assets | 25 |
+| Audio & Assets | 26 |
 | Community | 13 |
 | Docs | 3 |
 
-**Primary languages**：other (9) · Python (9) · JavaScript (5) · HTML (4) · TypeScript (3) · C# (2)
+**Primary languages**：Python (10) · other (9) · JavaScript (5) · HTML (4) · TypeScript (3) · C# (2)
 <!-- END:STATS -->
 
 ## About 中V General
@@ -91,12 +91,13 @@ _Automatically the top 5 by stars, excluding featured entries and those with 0 s
 27. [Jeffreyz8102/vsinger-live-track](https://github.com/Jeffreyz8102/vsinger-live-track) `TypeScript · tags: Data & Tools, Audio & Assets` — VSinger 演出歌单追踪：Vsinger 六人 + 嘉宾演出者，events/setlists 数据
 28. [jmgay114514/LuoTianyi](https://github.com/jmgay114514/LuoTianyi) `HTML · tags: Audio & Assets, Community` — Vsinger 六位角色介绍站，含洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯与墨清弦分页
 29. [koibi2/Vocaloid-singer-name-in-VSQX](https://github.com/koibi2/Vocaloid-singer-name-in-VSQX) `tags: Data & Tools, Audio & Assets, Voicebank` — Vocaloid歌手信息的对应表。vocaloid singer's name in vsqx(vocaloid3、4)。
-30. [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C# · tags: Game & Mod, Audio & Assets, Music, Game` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
-31. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Community, MCP / Agent` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文
-32. [snowrabbit-top/vsinger](https://github.com/snowrabbit-top/vsinger) `HTML · tags: Data & Tools, Audio & Assets, Community` — VSinger 资料站：洛天依、言和、乐正绫等歌手资料、作品与活动数据
-33. [sunny-luoyun/bilibili_vc](https://github.com/sunny-luoyun/bilibili_vc) `Python · tags: Data & Tools, Audio & Assets, Community, Voicebank` — B 站中文 VOCALOID 周刊统计数据整理
-34. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · tags: Audio & Assets, Community, Voicebank, Music` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
-35. [Vel044/vsinger-fanclub-card](https://github.com/Vel044/vsinger-fanclub-card) `Python · tags: Game & Mod, Audio & Assets, Community` — Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯
+30. [kun14s/Conts-VSinger](https://github.com/kun14s/Conts-VSinger) `Python · tags: Data & Tools, Audio & Assets, Music` — 开放、结构化、可机读的 VSinger 曲目资料库：按成员/曲目组织 JSON 与歌词
+31. [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C# · tags: Game & Mod, Audio & Assets, Music, Game` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
+32. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Community, MCP / Agent` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文
+33. [snowrabbit-top/vsinger](https://github.com/snowrabbit-top/vsinger) `HTML · tags: Data & Tools, Audio & Assets, Community` — VSinger 资料站：洛天依、言和、乐正绫等歌手资料、作品与活动数据
+34. [sunny-luoyun/bilibili_vc](https://github.com/sunny-luoyun/bilibili_vc) `Python · tags: Data & Tools, Audio & Assets, Community, Voicebank` — B 站中文 VOCALOID 周刊统计数据整理
+35. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · tags: Audio & Assets, Community, Voicebank, Music` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
+36. [Vel044/vsinger-fanclub-card](https://github.com/Vel044/vsinger-fanclub-card) `Python · tags: Game & Mod, Audio & Assets, Community` — Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯
 
 ## Low relevance
 
@@ -114,9 +115,9 @@ Full tag index: [docs/TAGS.md](docs/TAGS.md).
 - [Live2D](docs/tags/live2d.md) (1)
 - [TTS & AI](docs/tags/tts-ai.md) (7)
 - [Theme & Skin](docs/tags/theme-skin.md) (5)
-- [Data & Tools](docs/tags/data-tools.md) (14)
+- [Data & Tools](docs/tags/data-tools.md) (15)
 - [Game & Mod](docs/tags/game-mod.md) (9)
-- [Audio & Assets](docs/tags/audio-assets.md) (25)
+- [Audio & Assets](docs/tags/audio-assets.md) (26)
 - [Community](docs/tags/community-site.md) (13)
 - [Docs](docs/tags/docs.md) (3)
 - [Voicebank](docs/tags/voicebank.md) (11)
@@ -125,7 +126,7 @@ Full tag index: [docs/TAGS.md](docs/TAGS.md).
 - [Sticker](docs/tags/sticker.md) (2)
 - [Web](docs/tags/web.md) (2)
 - [AI Agent](docs/tags/agent.md) (1)
-- [Music](docs/tags/music.md) (9)
+- [Music](docs/tags/music.md) (10)
 - [Game](docs/tags/game.md) (3)
 - [Other](docs/tags/other.md) (4)
 <!-- END:ENTRIES -->

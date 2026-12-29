@@ -691,6 +691,28 @@
       ]
     },
     {
+      "id": 1510217591,
+      "full_name": "kun14s/Conts-VSinger",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "开放、结构化、可机读的 VSinger 曲目资料库：按成员/曲目组织 JSON 与歌词",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-28T15:16:15Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-29",
+      "source": "manual",
+      "evidence": [
+        "README: 开放、结构化、可机读的 VSinger 曲目资料库（成员/曲目 JSON + 歌词）"
+      ],
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "music"
+      ]
+    },
+    {
       "id": 468213689,
       "full_name": "memorydream/CyanStars",
       "aliases": [],

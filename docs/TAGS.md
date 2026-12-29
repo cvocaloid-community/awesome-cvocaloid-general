@@ -10,9 +10,9 @@
 | [Live2D](tags/live2d.md) | 1 |
 | [语音合成与对话 AI](tags/tts-ai.md) | 7 |
 | [主题·美化·壁纸](tags/theme-skin.md) | 5 |
-| [数据·知识库·工具链](tags/data-tools.md) | 14 |
+| [数据·知识库·工具链](tags/data-tools.md) | 15 |
 | [游戏·模组·硬件](tags/game-mod.md) | 9 |
-| [音频·乐谱·素材](tags/audio-assets.md) | 25 |
+| [音频·乐谱·素材](tags/audio-assets.md) | 26 |
 | [社区站点与服务](tags/community-site.md) | 13 |
 | [教程与文档](tags/docs.md) | 3 |
 | [声库与调教](tags/voicebank.md) | 11 |
@@ -21,6 +21,6 @@
 | [表情包](tags/sticker.md) | 2 |
 | [Web 前端](tags/web.md) | 2 |
 | [AI Agent](tags/agent.md) | 1 |
-| [音乐作品](tags/music.md) | 9 |
+| [音乐作品](tags/music.md) | 10 |
 | [游戏](tags/game.md) | 3 |
 | [其他](tags/other.md) | 4 |

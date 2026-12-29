@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-35 entries, ordered by stars.
+36 entries, ordered by stars.
 
 1. [luotianyi-dev/stickers-bilibili-chinese-vocaloid](https://github.com/luotianyi-dev/stickers-bilibili-chinese-vocaloid) `★18 · Python · tags: Theme & Skin, Audio & Assets, Voicebank, Sticker` — 哔哩哔哩 V 家表情包合集，提供 Telegram Sticker 与 CDN 分发
 2. [wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world](https://github.com/wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world) `★9 · C# · tags: TTS & AI, Game & Mod, Audio & Assets, AI Agent` — 《Outer Wilds》世末歌者同人剧情 MOD，洛天依作为可对话 NPC 登场，另含乐正绫
@@ -35,9 +35,10 @@
 27. [Jeffreyz8102/vsinger-live-track](https://github.com/Jeffreyz8102/vsinger-live-track) `TypeScript · tags: Data & Tools, Audio & Assets` — VSinger 演出歌单追踪：Vsinger 六人 + 嘉宾演出者，events/setlists 数据
 28. [jmgay114514/LuoTianyi](https://github.com/jmgay114514/LuoTianyi) `HTML · tags: Audio & Assets, Community` — Vsinger 六位角色介绍站，含洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯与墨清弦分页
 29. [koibi2/Vocaloid-singer-name-in-VSQX](https://github.com/koibi2/Vocaloid-singer-name-in-VSQX) `tags: Data & Tools, Audio & Assets, Voicebank` — Vocaloid歌手信息的对应表。vocaloid singer's name in vsqx(vocaloid3、4)。
-30. [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C# · tags: Game & Mod, Audio & Assets, Music, Game` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
-31. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Community, MCP / Agent` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文
-32. [snowrabbit-top/vsinger](https://github.com/snowrabbit-top/vsinger) `HTML · tags: Data & Tools, Audio & Assets, Community` — VSinger 资料站：洛天依、言和、乐正绫等歌手资料、作品与活动数据
-33. [sunny-luoyun/bilibili_vc](https://github.com/sunny-luoyun/bilibili_vc) `Python · tags: Data & Tools, Audio & Assets, Community, Voicebank` — B 站中文 VOCALOID 周刊统计数据整理
-34. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · tags: Audio & Assets, Community, Voicebank, Music` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
-35. [Vel044/vsinger-fanclub-card](https://github.com/Vel044/vsinger-fanclub-card) `Python · tags: Game & Mod, Audio & Assets, Community` — Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯
+30. [kun14s/Conts-VSinger](https://github.com/kun14s/Conts-VSinger) `Python · tags: Data & Tools, Audio & Assets, Music` — 开放、结构化、可机读的 VSinger 曲目资料库：按成员/曲目组织 JSON 与歌词
+31. [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C# · tags: Game & Mod, Audio & Assets, Music, Game` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
+32. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Community, MCP / Agent` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文
+33. [snowrabbit-top/vsinger](https://github.com/snowrabbit-top/vsinger) `HTML · tags: Data & Tools, Audio & Assets, Community` — VSinger 资料站：洛天依、言和、乐正绫等歌手资料、作品与活动数据
+34. [sunny-luoyun/bilibili_vc](https://github.com/sunny-luoyun/bilibili_vc) `Python · tags: Data & Tools, Audio & Assets, Community, Voicebank` — B 站中文 VOCALOID 周刊统计数据整理
+35. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · tags: Audio & Assets, Community, Voicebank, Music` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
+36. [Vel044/vsinger-fanclub-card](https://github.com/Vel044/vsinger-fanclub-card) `Python · tags: Game & Mod, Audio & Assets, Community` — Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯

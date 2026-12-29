@@ -1,4 +1,4 @@
-# 音乐作品 (9)
+# 音乐作品 (10)
 
 ← [返回标签索引](../TAGS.md)
 
@@ -9,5 +9,6 @@
 5. [Aoi-Karlin/astrbot_plugin_luoyiba](https://github.com/Aoi-Karlin/astrbot_plugin_luoyiba) `Python · 标签: 语音合成与对话 AI, 音频·乐谱·素材, 社区站点与服务, MCP / Agent 插件, 音乐作品` — 洛一把 · 中V 猜曲：内置洛天依入门曲库与经典曲目预设
 6. [baobao1270/lrc-sharing-vc-albums](https://github.com/baobao1270/lrc-sharing-vc-albums) `JavaScript · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 社区站点与服务, 声库与调教, 音乐作品` — VC歌词分享网：以专辑为单位浏览与下载 LRC 的中文 VOCALOID 静态站
 7. [Fujishima-Rurino/vsinger-song-finder](https://github.com/Fujishima-Rurino/vsinger-song-finder) `JavaScript · 标签: 数据·知识库·工具链, 音乐作品` — node.js utility to search through vsinger/tuber streams for specific songs
-8. [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C# · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 音乐作品, 游戏` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
-9. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · 标签: 音频·乐谱·素材, 社区站点与服务, 声库与调教, 音乐作品` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
+8. [kun14s/Conts-VSinger](https://github.com/kun14s/Conts-VSinger) `Python · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 音乐作品` — 开放、结构化、可机读的 VSinger 曲目资料库：按成员/曲目组织 JSON 与歌词
+9. [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C# · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 音乐作品, 游戏` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
+10. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · 标签: 音频·乐谱·素材, 社区站点与服务, 声库与调教, 音乐作品` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选

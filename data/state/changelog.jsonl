@@ -169,3 +169,4 @@
 {"at":"2026-12-28T15:01:01Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":1,"updated":0,"water":"2026-12-28"}
 {"at":"2026-12-28T17:51:27Z","action":"radar-scan","scanned":27,"queued":0,"excluded":0,"skipped":26,"watermark":"2026-12-28"}
 {"at":"2026-12-29T01:21:22Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
+{"at":"2026-12-29T01:50:35Z","action":"add","repo":"kun14s/Conts-VSinger","category":"data-tools","actor":"manual"}
