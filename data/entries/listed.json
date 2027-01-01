@@ -146,12 +146,34 @@
       ]
     },
     {
+      "id": 93931417,
+      "full_name": "LovelyA72/8051qianchenrumeng",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "8051 单片机播放洛天依的歌 Qianchenrumeng 的小程序",
+      "stars": 3,
+      "language": "C",
+      "pushed_at": "2017-06-10T11:02:49Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-17",
+      "source": "review",
+      "evidence": [
+        "review 2026-12-17: promoted after re-review"
+      ],
+      "character": "general",
+      "tags": [
+        "game-mod",
+        "audio-assets"
+      ]
+    },
+    {
       "id": 1331552235,
       "full_name": "YYRMMAYO/xuxin-desktop-pet",
       "aliases": [],
       "category": "desktop-pet",
       "desc": "安卓悬浮窗桌宠：初音未来/洛天依/乐正绫程序化角色建模、骨骼动画、语音互动与陪伴系统（Kotlin/Canvas）",
-      "stars": 4,
+      "stars": 3,
       "language": "Kotlin",
       "pushed_at": "2026-10-31T11:58:35Z",
       "archived": false,
@@ -179,7 +201,7 @@
       "desc": "寒棠 Daily/Minute：采集 B 站中文 VOCALOID 视频数据的工具，用于统计月报、洛榜与殿堂计时",
       "stars": 2,
       "language": "Java",
-      "pushed_at": "2026-06-06T15:54:18Z",
+      "pushed_at": "2026-12-31T09:55:10Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-12-23",
@@ -193,25 +215,27 @@
       ]
     },
     {
-      "id": 93931417,
-      "full_name": "LovelyA72/8051qianchenrumeng",
+      "id": 608913369,
+      "full_name": "kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source",
       "aliases": [],
-      "category": "game-mod",
-      "desc": "8051 单片机播放洛天依的歌 Qianchenrumeng 的小程序",
+      "category": "audio-assets",
       "stars": 2,
-      "language": "C",
-      "pushed_at": "2017-06-10T11:02:49Z",
+      "language": null,
+      "pushed_at": "2023-03-03T01:37:24Z",
       "archived": false,
       "fork": false,
-      "added_at": "2026-12-17",
-      "source": "review",
+      "added_at": "2026-11-08",
+      "source": "curation",
       "evidence": [
-        "review 2026-12-17: promoted after re-review"
+        "github-search",
+        "score:147"
       ],
+      "desc": "洛天依、乐正绫、言和的 VOCALOID5 官方声库资源整理",
       "character": "general",
       "tags": [
-        "game-mod",
-        "audio-assets"
+        "data-tools",
+        "audio-assets",
+        "voicebank"
       ]
     },
     {
@@ -286,30 +310,6 @@
       "tags": [
         "docs",
         "other"
-      ]
-    },
-    {
-      "id": 608913369,
-      "full_name": "kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source",
-      "aliases": [],
-      "category": "audio-assets",
-      "stars": 1,
-      "language": null,
-      "pushed_at": "2023-03-03T01:37:24Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:147"
-      ],
-      "desc": "洛天依、乐正绫、言和的 VOCALOID5 官方声库资源整理",
-      "character": "general",
-      "tags": [
-        "data-tools",
-        "audio-assets",
-        "voicebank"
       ]
     },
     {
@@ -744,7 +744,7 @@
       "desc": "中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文",
       "stars": 0,
       "language": "Python",
-      "pushed_at": "2026-11-28T09:58:49Z",
+      "pushed_at": "2026-12-21T13:17:13Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-12-16",

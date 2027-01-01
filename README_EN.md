@@ -15,7 +15,7 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**36 repositories · 9 categories · built 2027-01-01 · newest repository activity 2026-12-28**
+**36 repositories · 9 categories · built 2027-01-01 · newest repository activity 2026-12-31**
 
 | Category | Repos |
 | --- | --- |
@@ -68,13 +68,13 @@ _Automatically the top 5 by stars, excluding featured entries and those with 0 s
 ## Ranked
 
 6. [LinusTrevian/New-Singer-Grub](https://github.com/LinusTrevian/New-Singer-Grub) `★4 · tags: Theme & Skin, Audio & Assets, Voicebank, Wallpaper` — 少女乐队 GRUB 主题合集，含天依、初音等主题
-7. [YYRMMAYO/xuxin-desktop-pet](https://github.com/YYRMMAYO/xuxin-desktop-pet) `★4 · Kotlin · tags: Desktop Pet, Live2D, TTS & AI, Theme & Skin, Audio & Assets` — 安卓悬浮窗桌宠：初音未来/洛天依/乐正绫程序化角色建模、骨骼动画、语音互动与陪伴系统（Kotlin/Canvas）
-8. [icedata-top/hantang-daily](https://github.com/icedata-top/hantang-daily) `★2 · Java · tags: Data & Tools, Audio & Assets` — 寒棠 Daily/Minute：采集 B 站中文 VOCALOID 视频数据的工具，用于统计月报、洛榜与殿堂计时
-9. [LovelyA72/8051qianchenrumeng](https://github.com/LovelyA72/8051qianchenrumeng) `★2 · C · tags: Game & Mod, Audio & Assets` — 8051 单片机播放洛天依的歌 Qianchenrumeng 的小程序
-10. [tianyi-fanclub/tianyi-covered-song-lyrics](https://github.com/tianyi-fanclub/tianyi-covered-song-lyrics) `★2 · tags: Data & Tools, Audio & Assets, Community, Voicebank, Music` — 为 B 站上的 VOCALOID·UTAU 分区的音乐提供现成的LRC歌词文件
-11. [zb23333ww/astrbot_plugin_vsinger_gacha](https://github.com/zb23333ww/astrbot_plugin_vsinger_gacha) `★2 · Python · tags: TTS & AI, Game & Mod, Community, MCP / Agent` — B站收藏集抽卡 · AstrBot 移植版（Pillow 渲染，积分与 Azure 打卡互通）
-12. [Hermite215/ACE-Vsinger-software-](https://github.com/Hermite215/ACE-Vsinger-software-) `★1 · tags: Docs, Other` — Help more people know Vsinger
-13. [kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source](https://github.com/kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source) `★1 · tags: Data & Tools, Audio & Assets, Voicebank` — 洛天依、乐正绫、言和的 VOCALOID5 官方声库资源整理
+7. [LovelyA72/8051qianchenrumeng](https://github.com/LovelyA72/8051qianchenrumeng) `★3 · C · tags: Game & Mod, Audio & Assets` — 8051 单片机播放洛天依的歌 Qianchenrumeng 的小程序
+8. [YYRMMAYO/xuxin-desktop-pet](https://github.com/YYRMMAYO/xuxin-desktop-pet) `★3 · Kotlin · tags: Desktop Pet, Live2D, TTS & AI, Theme & Skin, Audio & Assets` — 安卓悬浮窗桌宠：初音未来/洛天依/乐正绫程序化角色建模、骨骼动画、语音互动与陪伴系统（Kotlin/Canvas）
+9. [icedata-top/hantang-daily](https://github.com/icedata-top/hantang-daily) `★2 · Java · tags: Data & Tools, Audio & Assets` — 寒棠 Daily/Minute：采集 B 站中文 VOCALOID 视频数据的工具，用于统计月报、洛榜与殿堂计时
+10. [kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source](https://github.com/kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source) `★2 · tags: Data & Tools, Audio & Assets, Voicebank` — 洛天依、乐正绫、言和的 VOCALOID5 官方声库资源整理
+11. [tianyi-fanclub/tianyi-covered-song-lyrics](https://github.com/tianyi-fanclub/tianyi-covered-song-lyrics) `★2 · tags: Data & Tools, Audio & Assets, Community, Voicebank, Music` — 为 B 站上的 VOCALOID·UTAU 分区的音乐提供现成的LRC歌词文件
+12. [zb23333ww/astrbot_plugin_vsinger_gacha](https://github.com/zb23333ww/astrbot_plugin_vsinger_gacha) `★2 · Python · tags: TTS & AI, Game & Mod, Community, MCP / Agent` — B站收藏集抽卡 · AstrBot 移植版（Pillow 渲染，积分与 Azure 打卡互通）
+13. [Hermite215/ACE-Vsinger-software-](https://github.com/Hermite215/ACE-Vsinger-software-) `★1 · tags: Docs, Other` — Help more people know Vsinger
 14. [klovelovely/6cf-f00](https://github.com/klovelovely/6cf-f00) `★1 · HTML · tags: Theme & Skin, Audio & Assets, Community` — 洛天依 × 乐正绫 主题单页
 15. [leisquid/vsinger-voicebank-packages-design](https://github.com/leisquid/vsinger-voicebank-packages-design) `★1 · tags: TTS & AI, Audio & Assets, Voicebank, Sticker` — Vsinger voicebank packages design
 16. [lytCNAORevision2018/Python_Learning_Examples_Based_on_Vsingers](https://github.com/lytCNAORevision2018/Python_Learning_Examples_Based_on_Vsingers) `★1 · Python · tags: Docs, Other` — 以 Vsinger 为背景的 Python 基础教程示例代码
